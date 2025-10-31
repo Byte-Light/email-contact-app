@@ -3,7 +3,7 @@
 
 import React, { useState } from 'react'
 
-export default function ContactPage(): JSX.Element {
+export default function ContactPage() {
   const [name, setName] = useState('')
   const [email, setEmail] = useState('')
   const [message, setMessage] = useState('')
